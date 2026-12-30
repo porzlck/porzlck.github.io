@@ -1,0 +1,734 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>porzlck - Mathematics · Algorithms · AI</title><meta name="author" content="porzlck"><meta name="copyright" content="porzlck"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="光影 · Glimpses">
+<meta property="og:type" content="website">
+<meta property="og:title" content="光影">
+<meta property="og:url" content="https://porzlck.github.io/photos/index.html">
+<meta property="og:site_name" content="porzlck">
+<meta property="og:description" content="光影 · Glimpses">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://porzlck.github.io/img/author.jpg">
+<meta property="article:author" content="porzlck">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://porzlck.github.io/img/author.jpg"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://porzlck.github.io/photos/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//www.google-analytics.com" crossorigin=""/><link rel="stylesheet" href="/css/index.css?v=5.5.4"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        if (!ttl) return
+        const expiry = Date.now() + ttl * 86400000
+        localStorage.setItem(key, JSON.stringify({ value, expiry }))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return undefined
+        const { value, expiry } = JSON.parse(itemStr)
+        if (Date.now() > expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return value
+      }
+    }
+
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
+        const script = document.createElement('script')
+        script.src = url
+        script.async = true
+        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
+        script.onload = script.onreadystatechange = () => {
+          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        }
+        script.onerror = reject
+        document.head.appendChild(script)
+      }),
+      getCSS: (url, id) => new Promise((resolve, reject) => {
+        const link = document.createElement('link')
+        link.rel = 'stylesheet'
+        link.href = url
+        if (id) link.id = id
+        link.onload = link.onreadystatechange = () => {
+          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
+        }
+        link.onerror = reject
+        document.head.appendChild(link)
+      }),
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const activateDarkMode = () => {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-XDPDRHXY7R"></script><script>window.dataLayer = window.dataLayer || []
+function gtag(){dataLayer.push(arguments)}
+gtag('js', new Date())
+gtag('config', 'G-XDPDRHXY7R')
+btf.addGlobalFn('pjaxComplete', () => {
+  gtag('config', 'G-XDPDRHXY7R', {'page_path': window.location.pathname})
+}, 'google_analytics')
+</script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":false,"top_n_per_article":1,"unescape":false,"pagination":{"enable":false,"hitsPerPage":8},"languages":{"hits_empty":"未找到符合您查询的内容：${query}","hits_stats":"共找到 ${hits} 篇文章"}},
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '光影',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'home'
+}</script><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="/css/post-heatmap.css"><link rel="stylesheet" href="/css/random-posts.css"><meta name="generator" content="Hexo 8.1.1"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/author.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">266</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">209</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">26</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/photos/"><i class="fa-fw fas fa-camera"></i><span> 光影</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/message/"><i class="fa-fw fas fa-comment-dots"></i><span> 留言板</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/photos/"><i class="fa-fw fas fa-camera"></i><span> 光影</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div><div class="menus_item"><a class="site-page" href="/message/"><i class="fa-fw fas fa-comment-dots"></i><span> 留言板</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><h1 class="title-seo">光影</h1></header><main class="layout hide-aside" id="content-inner"><div id="page"><div class="page-title">光影</div><div class="container" id="article-container"><style>#content-inner:has(#gp){width:88.4%;max-width:1358px;padding:0;margin:0 auto}
+#page:has(#gp){width:100%!important;max-width:none!important;background:none!important;box-shadow:none!important;padding:0!important}
+#page:has(#gp)>.page-title,#content-inner:has(#gp) #aside-content{display:none!important}
+body:has(#gp) #nav a[href$="/photos/"]{color:#74c8eb!important;border-bottom:2px solid}
+#gp{--ink:#25282c;--dim:#636974;--rule:#d1d4d8;--dot:#49addb;--gap:clamp(5px,.6vw,11px);color:var(--ink);padding:clamp(24px,3vw,58px) 0 70px;line-height:1.5;text-align:left;letter-spacing:0}
+[data-theme=dark] #gp{--ink:#eee;--dim:#aaa;--rule:#484848;--dot:#8cd8ff}
+#gp *{box-sizing:border-box}
+#gp .gp-head,#gp label,#gp .gp-place{display:flex;align-items:center;gap:8px}
+#gp .gp-head{justify-content:space-between;font-size:clamp(26px,2.25vw,36px);border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:30px}
+#gp small{color:var(--dim);font-size:clamp(15px,1.2vw,20px)}
+#gp .gp-head small{vertical-align:middle;letter-spacing:.26em;margin-left:6px;font-size:.5em}
+#gp label{font-size:clamp(15px,1.25vw,20px)}
+#gp select{cursor:pointer;background:transparent;border:0;font:inherit;color:inherit;padding:4px}
+#gp option{background:var(--card-bg,#fff);color:var(--ink)}
+#gp .gp-entry{display:grid;grid-template-columns:8.6% 1fr}
+#gp [hidden]{display:none!important}
+#gp time{font-size:clamp(21px,2vw,34px);line-height:1.24}
+#gp time small{display:block;margin-top:7px}
+#gp .gp-body{position:relative;min-width:0;padding:0 0 3.6% 2.8%;overflow-wrap:anywhere}
+#gp .gp-body:before,#gp .gp-body:after{content:"";position:absolute;left:0;top:1em}
+#gp .gp-body:before{width:1px;background:var(--rule);height:100%}
+#gp .gp-body:after{width:11px;height:11px;border-radius:50%;background:var(--dot);transform:translate(-50%,-50%)}
+#gp .gp-entry:not(:has(~.gp-entry:not([hidden]))) .gp-body:before{display:none}
+#gp .gp-place{color:var(--dim);font-size:clamp(15px,1.23vw,20px);margin-bottom:8px}
+#gp .gp-note{white-space:pre-line;font-size:clamp(18px,1.45vw,24px);margin-bottom:18px}
+#gp .gp-grid{position:relative;width:100%;min-width:0;min-height:1px}
+#gp button{display:block;border:0;padding:0;margin:0;cursor:pointer;color:white;line-height:1}
+#gp .gp-shot{position:absolute;min-width:0;min-height:0;max-width:none;overflow:hidden;background:var(--rule);border-radius:6px;cursor:zoom-in}
+#gp .gp-shot span{position:absolute;inset:0;background-position:center;background-size:cover;transition:transform .32s}
+@media(hover:hover){#gp .gp-shot:hover span{transform:scale(1.035)}}
+html:has(#gp dialog[open]){overflow:hidden}
+#gp dialog{background:#090909fa;color:white;position:fixed;inset:0;border:none;margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;touch-action:pan-y pinch-zoom}
+#gp dialog::backdrop{background:#000}
+#gp dialog[open]{display:grid;place-items:center}
+#gp dialog button{position:absolute;z-index:2;background:#1119;width:48px;height:48px;font-size:38px;border-radius:50%;right:12px;top:calc(50% - 24px)}
+#gp dialog button:first-child{top:12px}
+#gp dialog button:nth-child(2){left:12px}
+#gp .gp-full{width:100%;height:calc(100% - 130px);background:center/contain no-repeat}
+#gp output{position:absolute;bottom:15px;max-width:94%;font-size:15px;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+@media(max-width:850px){
+ #gp .gp-entry{grid-template-columns:76px 1fr}
+ #gp .gp-body{padding:0 0 32px 20px}
+}
+@media(max-width:640px){
+ #content-inner:has(#gp){width:92%}
+ #gp .gp-entry{display:block;position:relative;padding-left:16px}
+ #gp time{display:flex;align-items:baseline;gap:8px;font-size:21px;margin-bottom:6px}
+ #gp time small{margin:0;font-size:14px}
+ #gp .gp-body{position:static;padding:0 0 30px}
+ #gp .gp-body:after{width:8px;height:8px}
+ #gp .gp-head small{letter-spacing:.14em;font-size:11px;margin:0}
+ #gp .gp-head{margin-bottom:20px}
+ #gp label{gap:2px;font-size:14px}
+ #gp .gp-place{font-size:14px;margin-bottom:4px}
+ #gp .gp-note{font-size:16px;margin-bottom:12px}
+
+}
+#gp button.gp-more{margin:12px auto;padding:14px 24px;border-radius:6px;background:transparent;border:1px solid var(--rule);font-size:15px;color:var(--ink)}
+
+body:has(#gp),body:has(#gp) #body-wrap,body:has(#gp) #web_bg{background:#0b0b0b!important}
+body:has(#gp) #page-header,body:has(#gp) #nav,body:has(#gp) #footer{background:#101010!important}
+body:has(#gp) #nav .site-page,body:has(#gp) #nav .site-name,body:has(#gp) #nav #toggle-menu{color:#ccc}
+body:has(#gp) #nav .site-page[href$="/photos/"]{color:#8cd8ff!important}
+body:has(#gp) #nav .menus_item_child{background:#191919}
+body:has(#gp) #gp{--ink:#eee;--dim:#aaa;--rule:#454545;--dot:#8cd8ff;color-scheme:dark}
+#gp option{background:#181818}
+#gp .gp-shot{background:#1b1b1b}
+#gp .gp-shot:focus-visible{outline:2px solid var(--dot);outline-offset:1px}
+#gp .gp-shot span{background-repeat:no-repeat}
+#gp .gp-shot.gp-error:after{content:'图片未加载';color:#aaa;font-size:12px}
+#gp .gp-shot.gp-small:hover span{transform:none}
+#gp time{font-size:clamp(21px,2vw,30px)}
+#gp .gp-place{font-size:clamp(14px,1.22vw,18px)}
+#gp .gp-note{font-size:clamp(16px,1.45vw,22px)}
+@media(max-width:640px){#gp .gp-note{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){#gp .gp-shot:hover span{transform:none}}
+</style><section id="gp">
+ <div class="gp-head"><div role="heading" aria-level="1">光影 <small>GLIMPSES</small></div>
+ <label><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18"/></svg><select aria-label="按年份筛选"><option value="">全部年份</option><option value="2026">2026 年</option></select></label></div>
+ <section class="gp-entry" data-year="2026">
+ <time datetime="2026-12-30">12.30<small>2026</small></time>
+ <div class="gp-body"><div class="gp-place"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path fill-rule="evenodd" d="M12 23S3 13 3 9a9 9 0 1118 0c0 4-9 14-9 14M12 6a3 3 0 100 6 3 3 0 000-6"/></svg>北京</div>
+ <div class="gp-note">今年的最后一场比赛结束了。</div><div class="gp-grid"><button type="button" class="gp-shot" aria-label="查看第 1 张照片" data-big="https://res.cloudinary.com/cbnt1dca/image/upload/v1798607520/porzlck_glimpses/c72627769295f1b170d34c71-2400.webp"><span data-src="https://res.cloudinary.com/cbnt1dca/image/upload/v1798607519/porzlck_glimpses/c72627769295f1b170d34c71-960.webp" style=""></span></button></div></div></section>
+ <dialog aria-label="浏览照片"><button type="button" aria-label="关闭">×</button><button type="button" aria-label="上一张">‹</button><div class="gp-full"></div><button type="button" aria-label="下一张">›</button><output aria-live="polite"></output></dialog>
+ </section><script>;(() => {
+ const root=document.querySelector('#gp')
+ if (!root || root.dataset.ready) return
+ root.dataset.ready='1'
+ const all=s=>Array.from(root.querySelectorAll(s))
+ const select=root.querySelector('select'), modal=root.querySelector('dialog')
+ const [close,prev,next]=all('dialog button'), full=root.querySelector('.gp-full')
+ // Calculate each row from actual thumbnail dimensions. No fixed-width crops.
+ function arrange(grid){
+   const W=grid.clientWidth
+   if(!W)return
+   const tiles=Array.from(grid.children)
+   const n=tiles.length
+   if(!n)return
+   const gap=Math.round(Math.min(10,Math.max(5,W*.008)))
+   const img=tiles.map(t=>t.gpSize||{r:1.35,h:960})
+   const mobile=W<560
+   const target=Math.min(318,Math.max(145,W*.29))
+   let y=0
+   function place(i,x,top,w,h){
+     const tile=tiles[i]
+     Object.assign(tile.style,{left:x+'px',top:top+'px',width:w+'px',height:h+'px'})
+     tile.classList.toggle('gp-small',h>=img[i].h*.96)
+   }
+   // A full-height tile, a vertical pair, and optionally a second full-height tile.
+   // The pair's widths agree because r1*h1 = r2*h2.
+   function mosaic(){
+     if(mobile || (n!==3 && n!==4))return false
+     let best
+     for(let k=0;k<n-1;k++){
+       const a=img[k].r,b=img[k+1].r
+       const pair=a*b/(a+b)
+       const sides=img.filter((_,i)=>i!==k&&i!==k+1)
+       let H=(W-(n-2)*gap+pair*gap)/(pair+sides.reduce((s,t)=>s+t.r,0))
+       H=Math.min(H,470,...sides.map(t=>t.h),gap+img[k].h*a/pair,gap+img[k+1].h*b/pair)
+       const mid=pair*(H-gap)
+       const width=mid+sides.reduce((s,t)=>s+t.r*H,0)+(n-2)*gap
+       const minSide=Math.min(mid,mid/a,mid/b,...sides.map(t=>t.r*H))
+       if(width<W*.83 || minSide<Math.min(128,W*.14) || H<W*.24)continue
+       const score=width/W+minSide/W*.15+(k===1 ? .24 : 0)-Math.abs(H/W-.375)*.5
+       if(!best||score>best.score)best={k,H,mid,score}
+     }
+     if(!best)return false
+     const {k,H,mid}=best
+     let x=0
+     for(let i=0;i<n;i++){
+       if(i===k){
+         const h=mid/img[i].r
+         place(i,x,0,mid,h)
+         place(i+1,x,h+gap,mid,H-gap-h)
+         i++;x+=mid+gap
+       }else{
+         const w=img[i].r*H
+         place(i,x,0,w,H);x+=w+gap
+       }
+     }
+     y=H
+     return true
+   }
+   if(n===1){
+     const {r,h}=img[0]
+     y=Math.min(h,Math.min(W,540)/r,mobile?330:360)
+     place(0,0,0,r*y,y)
+   }else if(!((n===4 || (n===3 && Math.max(...img.map(t=>t.r))/Math.min(...img.map(t=>t.r))>1.65)) && mosaic())){
+     // Dynamic programming balances row heights while preserving file order.
+     const dp=Array(n+1).fill(Infinity),rows=[]
+     dp[n]=0
+     for(let i=n-1;i>=0;i--){
+       let ratio=0,cap=n<=4?400:360
+       for(let j=i;j<Math.min(n,i+(mobile?2:5));j++){
+         ratio+=img[j].r
+         cap=Math.min(cap,img[j].h)
+         const available=W-gap*(j-i)
+         const h=Math.min(cap,available/ratio)
+         const blank=1-h*ratio/available
+         let cost=((h-target)/target)**2+blank*blank*(j===n-1?1.7:4)+.24
+         if(j===i && n>1)cost+=.65
+         if(h<Math.min(96,W*.26))cost+=2
+         if(n<=3 && !mobile && i===0 && j===n-1 && h>=125 && blank<.4)cost=0
+         if(cost+dp[j+1]<dp[i]){dp[i]=cost+dp[j+1];rows[i]={end:j,h}}
+       }
+     }
+     for(let i=0;i<n;){
+       const {end,h}=rows[i]
+       let x=0
+       for(;i<=end;i++){
+         const w=img[i].r*h
+         place(i,x,y,w,h);x+=w+gap
+       }
+       y+=h+(i<n?gap:0)
+     }
+   }
+   grid.style.height=y+'px'
+ }
+ const dirty=new Set()
+ let frame=0
+ function queue(grid){
+   dirty.add(grid)
+   if(!frame)frame=requestAnimationFrame(()=>{
+     frame=0
+     dirty.forEach(arrange);dirty.clear()
+   })
+ }
+ const resize=new ResizeObserver(changes=>{
+   for(const {target} of changes){
+     if(target.clientWidth!==target.gpWidth){
+       target.gpWidth=target.clientWidth
+       queue(target)
+     }
+   }
+ })
+ const load=el=>{
+   const tile=el.parentElement,grid=tile.parentElement
+   const photo=new Image()
+   photo.onload=()=>{
+     if(!photo.naturalHeight)return
+     tile.gpSize={r:photo.naturalWidth/photo.naturalHeight,h:photo.naturalHeight}
+     el.style.backgroundImage='url("'+el.dataset.src+'")'
+     queue(grid)
+   }
+   photo.onerror=()=>tile.classList.add('gp-error')
+   photo.src=el.dataset.src
+ }
+ const io='IntersectionObserver' in window ? new IntersectionObserver(items=>{
+   for(const item of items) if(item.isIntersecting){load(item.target);io.unobserve(item.target)}
+ },{rootMargin:'400px'}) : null
+ const entries=all('.gp-entry')
+ const more=document.createElement('button')
+ more.type='button'
+ more.className='gp-more'
+ root.insertBefore(more,modal)
+ let count=20
+ function render(){
+   let n=0
+   for(const el of entries){
+     const match=!select.value || el.dataset.year===select.value
+     el.hidden=!match || ++n>count
+     if(!el.hidden && !el.dataset.observed){
+       el.dataset.observed='1'
+       const grid=el.querySelector('.gp-grid')
+       arrange(grid)
+       resize.observe(grid)
+       el.querySelectorAll('[data-src]').forEach(tile=>io?io.observe(tile):load(tile))
+     }
+   }
+   more.hidden=n<=count
+   more.textContent='查看更多 · 剩余 '+Math.max(0,n-count)+' 组'
+ }
+ more.onclick=()=>{count+=20;render()}
+ select.onchange=()=>{count=20;render()}
+ select.onchange()
+ let shots=[],pos=0,x
+ function show(i){
+   pos=(i+shots.length)%shots.length
+   const shot=shots[pos],entry=shot.closest('.gp-entry')
+   full.style.cssText=''
+   full.style.backgroundImage='url("'+shot.dataset.big+'")'
+   modal.querySelector('output').textContent=[entry.querySelector('time').dateTime,entry.querySelector('.gp-place')?.textContent,(pos+1)+' / '+shots.length].filter(Boolean).join('　')
+   prev.hidden=next.hidden=shots.length===1
+ }
+ all('.gp-shot').forEach(btn=>btn.onclick=()=>{
+   shots=all('.gp-entry:not([hidden]) .gp-shot')
+   show(shots.indexOf(btn));modal.showModal()
+ })
+ close.onclick=()=>modal.close()
+ prev.onclick=()=>show(pos-1)
+ next.onclick=()=>show(pos+1)
+ modal.onclick=e=>{if(e.target===modal||e.target===full) modal.close()}
+ modal.onkeydown=e=>{
+   if(e.key==='ArrowLeft') prev.click()
+   if(e.key==='ArrowRight') next.click()
+ }
+ modal.ontouchstart=e=>{x=e.touches[0].clientX}
+ modal.ontouchend=e=>{
+   const delta=e.changedTouches[0].clientX-x
+   if(Math.abs(delta)>55)show(pos+(delta<0?1:-1))
+ }
+})()
+</script></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2026 By porzlck</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.1</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.5.4</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.5.4"></script><script src="/js/main.js?v=5.5.4"></script><div class="js-pjax"><script>(() => {
+  const parseViewBox = viewBox => {
+    if (!viewBox) return null
+    const parts = viewBox.trim().split(/[\s,]+/).map(n => Number(n))
+    if (parts.length !== 4 || parts.some(n => Number.isNaN(n))) return null
+    return parts
+  }
+
+  const getSvgViewBox = svg => {
+    const attr = parseViewBox(svg.getAttribute('viewBox'))
+    if (attr) return attr
+
+    // Fallback: use bbox to build a viewBox
+    try {
+      const bbox = svg.getBBox()
+      if (bbox && bbox.width && bbox.height) return [bbox.x, bbox.y, bbox.width, bbox.height]
+    } catch (e) {
+      // getBBox may fail on some edge cases; ignore
+    }
+
+    const w = Number(svg.getAttribute('width')) || 0
+    const h = Number(svg.getAttribute('height')) || 0
+    if (w > 0 && h > 0) return [0, 0, w, h]
+    return [0, 0, 100, 100]
+  }
+
+  const setSvgViewBox = (svg, vb) => {
+    svg.setAttribute('viewBox', `${vb[0]} ${vb[1]} ${vb[2]} ${vb[3]}`)
+  }
+
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v))
+
+  const openSvgInNewTab = ({ source, initViewBox }) => {
+    const getClonedSvg = () => {
+      if (typeof source === 'string') {
+        const template = document.createElement('template')
+        template.innerHTML = source.trim()
+        const svg = template.content.querySelector('svg')
+        return svg ? svg.cloneNode(true) : null
+      }
+      if (source && typeof source.cloneNode === 'function') {
+        return source.cloneNode(true)
+      }
+      return null
+    }
+
+    const clone = getClonedSvg()
+    if (!clone) return
+    if (initViewBox && initViewBox.length === 4) {
+      clone.setAttribute('viewBox', initViewBox.join(' '))
+    }
+    if (!clone.getAttribute('xmlns')) clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg')
+    if (!clone.getAttribute('xmlns:xlink') && clone.outerHTML.includes('xlink:')) {
+      clone.setAttribute('xmlns:xlink', 'http://www.w3.org/1999/xlink')
+    }
+    // inject background to match current theme
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark'
+    const bg = getComputedStyle(document.body).backgroundColor || (isDark ? '#1e1e1e' : '#ffffff')
+    if (!clone.style.background) clone.style.background = bg
+
+    const serializer = new XMLSerializer()
+    const svgSource = serializer.serializeToString(clone)
+    const htmlSource = `<!doctype html><html><head><meta charset="utf-8" />
+      <style>
+        html, body { width: 100%; height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; background: ${bg}; }
+        svg { max-width: 100%; max-height: 100%; height: auto; width: auto; }
+      </style>
+      </head><body>${svgSource}</body></html>`
+    const blob = new Blob([htmlSource], { type: 'text/html;charset=utf-8' })
+    const url = URL.createObjectURL(blob)
+    window.open(url, '_blank', 'noopener')
+    setTimeout(() => URL.revokeObjectURL(url), 30000)
+  }
+
+  const attachMermaidViewerButton = wrap => {
+    let btn = wrap.querySelector('.mermaid-open-btn')
+    if (!btn) {
+      btn = document.createElement('button')
+      btn.type = 'button'
+      btn.className = 'mermaid-open-btn'
+      wrap.appendChild(btn)
+    }
+
+    btn.innerHTML = '<i class="fa fa-search fa-fw" aria-hidden="true"></i>'
+
+    if (!btn.__mermaidViewerBound) {
+      btn.addEventListener('click', e => {
+        e.preventDefault()
+        e.stopPropagation()
+        const svg = wrap.__mermaidOriginalSvg || wrap.querySelector('svg')
+        if (!svg) return
+        const initViewBox = wrap.__mermaidInitViewBox
+        if (typeof svg === 'string') {
+          openSvgInNewTab({ source: svg, initViewBox })
+          return
+        }
+        openSvgInNewTab({ source: svg, initViewBox })
+      })
+      btn.__mermaidViewerBound = true
+    }
+  }
+
+  // Zoom around a point (px, py) in the SVG viewport (in viewBox coordinates)
+  const zoomAtPoint = (vb, factor, px, py) => {
+    const w = vb[2] * factor
+    const h = vb[3] * factor
+    const nx = px - (px - vb[0]) * factor
+    const ny = py - (py - vb[1]) * factor
+    return [nx, ny, w, h]
+  }
+
+  const initMermaidGestures = wrap => {
+    const svg = wrap.querySelector('svg')
+    if (!svg) return
+
+    // Ensure viewBox exists so gestures always work
+    const initVb = getSvgViewBox(svg)
+    wrap.__mermaidInitViewBox = initVb
+    wrap.__mermaidCurViewBox = initVb.slice()
+    setSvgViewBox(svg, initVb)
+
+    // Avoid binding multiple times on themeChange/pjax
+    if (wrap.__mermaidGestureBound) return
+    wrap.__mermaidGestureBound = true
+
+    // Helper: map client (viewport) coordinate -> viewBox coordinate
+    const clientToViewBox = (clientX, clientY) => {
+      const rect = svg.getBoundingClientRect()
+      const vb = wrap.__mermaidCurViewBox || getSvgViewBox(svg)
+      const x = vb[0] + (clientX - rect.left) * (vb[2] / rect.width)
+      const y = vb[1] + (clientY - rect.top) * (vb[3] / rect.height)
+      return { x, y, rect, vb }
+    }
+
+    const state = {
+      pointers: new Map(),
+      startVb: null,
+      startDist: 0,
+      startCenter: null
+    }
+
+    const clampVb = vb => {
+      const init = wrap.__mermaidInitViewBox || vb
+      const minW = init[2] * 0.1
+      const maxW = init[2] * 10
+      const minH = init[3] * 0.1
+      const maxH = init[3] * 10
+      vb[2] = clamp(vb[2], minW, maxW)
+      vb[3] = clamp(vb[3], minH, maxH)
+      return vb
+    }
+
+    const setCurVb = vb => {
+      vb = clampVb(vb)
+      wrap.__mermaidCurViewBox = vb
+      setSvgViewBox(svg, vb)
+    }
+
+    const onPointerDown = e => {
+      // Allow only primary button for mouse
+      if (e.pointerType === 'mouse' && e.button !== 0) return
+      svg.setPointerCapture(e.pointerId)
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+
+      if (state.pointers.size === 1) {
+        state.startVb = (wrap.__mermaidCurViewBox || getSvgViewBox(svg)).slice()
+      } else if (state.pointers.size === 2) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        state.startDist = Math.hypot(dx, dy)
+        state.startVb = (wrap.__mermaidCurViewBox || getSvgViewBox(svg)).slice()
+        state.startCenter = { x: (pts[0].x + pts[1].x) / 2, y: (pts[0].y + pts[1].y) / 2 }
+      }
+    }
+
+    const onPointerMove = e => {
+      if (!state.pointers.has(e.pointerId)) return
+      state.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY })
+
+      // Pan with 1 pointer
+      if (state.pointers.size === 1 && state.startVb) {
+        const p = [...state.pointers.values()][0]
+        const prev = { x: e.clientX - e.movementX, y: e.clientY - e.movementY }
+        // movementX/Y unreliable on touch, compute from stored last position
+        const last = wrap.__mermaidLastSinglePointer || p
+        const dxClient = p.x - last.x
+        const dyClient = p.y - last.y
+        wrap.__mermaidLastSinglePointer = p
+
+        const { rect } = clientToViewBox(p.x, p.y)
+        const vb = (wrap.__mermaidCurViewBox || getSvgViewBox(svg)).slice()
+        const dx = dxClient * (vb[2] / rect.width)
+        const dy = dyClient * (vb[3] / rect.height)
+        setCurVb([vb[0] - dx, vb[1] - dy, vb[2], vb[3]])
+        return
+      }
+
+      // Pinch zoom with 2 pointers
+      if (state.pointers.size === 2 && state.startVb && state.startDist > 0) {
+        const pts = [...state.pointers.values()]
+        const dx = pts[0].x - pts[1].x
+        const dy = pts[0].y - pts[1].y
+        const dist = Math.hypot(dx, dy)
+        if (!dist) return
+        const factor = state.startDist / dist // dist bigger => zoom in (viewBox smaller)
+
+        const cx = (pts[0].x + pts[1].x) / 2
+        const cy = (pts[0].y + pts[1].y) / 2
+        const centerClient = { x: cx, y: cy }
+
+        const pxy = clientToViewBox(centerClient.x, centerClient.y)
+        const cpx = pxy.x
+        const cpy = pxy.y
+
+        const vb = zoomAtPoint(state.startVb, factor, cpx, cpy)
+        setCurVb(vb)
+      }
+    }
+
+    const onPointerUpOrCancel = e => {
+      state.pointers.delete(e.pointerId)
+      if (state.pointers.size === 0) {
+        state.startVb = null
+        state.startDist = 0
+        state.startCenter = null
+        wrap.__mermaidLastSinglePointer = null
+      } else if (state.pointers.size === 1) {
+        // reset single pointer baseline to avoid jump
+        wrap.__mermaidLastSinglePointer = [...state.pointers.values()][0]
+      }
+    }
+
+    // Wheel zoom (mouse/trackpad)
+    const onWheel = e => {
+      // ctrlKey on mac trackpad pinch; we treat both as zoom
+      e.preventDefault()
+      const delta = e.deltaY
+      const zoomFactor = delta > 0 ? 1.1 : 0.9
+      const { x, y } = clientToViewBox(e.clientX, e.clientY)
+      const vb = (wrap.__mermaidCurViewBox || getSvgViewBox(svg)).slice()
+      setCurVb(zoomAtPoint(vb, zoomFactor, x, y))
+    }
+
+    const onDblClick = () => {
+      const init = wrap.__mermaidInitViewBox
+      if (!init) return
+      wrap.__mermaidCurViewBox = init.slice()
+      setSvgViewBox(svg, init)
+    }
+
+    svg.addEventListener('pointerdown', onPointerDown)
+    svg.addEventListener('pointermove', onPointerMove)
+    svg.addEventListener('pointerup', onPointerUpOrCancel)
+    svg.addEventListener('pointercancel', onPointerUpOrCancel)
+    svg.addEventListener('wheel', onWheel, { passive: false })
+    svg.addEventListener('dblclick', onDblClick)
+  }
+
+  const runMermaid = ele => {
+    window.loadMermaid = true
+    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
+
+    ele.forEach((item, index) => {
+      const mermaidSrc = item.firstElementChild
+
+      // Clear old render (themeChange/pjax will rerun)
+      const oldSvg = item.querySelector('svg')
+      if (oldSvg) oldSvg.remove()
+      item.__mermaidGestureBound = false
+
+      const config = mermaidSrc.dataset.config ? JSON.parse(mermaidSrc.dataset.config) : {}
+      if (!config.theme) {
+        config.theme = theme
+      }
+      const mermaidThemeConfig = `%%{init: ${JSON.stringify(config)}}%%\n`
+      const mermaidID = `mermaid-${index}`
+      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
+
+      const renderFn = mermaid.render(mermaidID, mermaidDefinition)
+      const renderMermaid = svg => {
+        mermaidSrc.insertAdjacentHTML('afterend', svg)
+        if (true) initMermaidGestures(item)
+        item.__mermaidOriginalSvg = svg
+        if (true) attachMermaidViewerButton(item)
+      }
+
+
+      // mermaid v9 and v10 compatibility
+      typeof renderFn === 'string' ? renderMermaid(renderFn) : renderFn.then(({ svg }) => renderMermaid(svg))
+    })
+  }
+
+  const codeToMermaid = () => {
+    const codeMermaidEle = document.querySelectorAll('pre > code.mermaid')
+    if (codeMermaidEle.length === 0) return
+
+    codeMermaidEle.forEach(ele => {
+      const preEle = document.createElement('pre')
+      preEle.className = 'mermaid-src'
+      preEle.hidden = true
+      preEle.textContent = ele.textContent
+      const newEle = document.createElement('div')
+      newEle.className = 'mermaid-wrap'
+      newEle.appendChild(preEle)
+      ele.parentNode.replaceWith(newEle)
+    })
+  }
+
+  const loadMermaid = () => {
+    if (true) codeToMermaid()
+    const $mermaid = document.querySelectorAll('#article-container .mermaid-wrap')
+    if ($mermaid.length === 0) return
+
+    const runMermaidFn = () => runMermaid($mermaid)
+    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
+    window.loadMermaid ? runMermaidFn() : btf.getScript('https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.min.js').then(runMermaidFn)
+  }
+
+  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
+  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
+})()</script></div><script defer src="/js/post-heatmap.js"></script><script defer src="/js/random-posts.js"></script><script defer src="/js/tag-search.js"></script><script async data-pjax src="https://events.vercount.one/js"></script><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><i class="fas fa-spinner fa-pulse" id="loading-status" hidden="hidden"></i><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="text-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据加载中</span></div><div class="local-search-input"><input placeholder="请输入关键词" type="text"/></div><hr/><div id="local-search-results"></div><div class="ais-Pagination" id="local-search-pagination" style="display:none;"><ul class="ais-Pagination-list"></ul></div><div id="local-search-stats"></div></div><div id="search-mask"></div><script src="/js/search/local-search.js?v=5.5.4"></script></div></div></body></html>
