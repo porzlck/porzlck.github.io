@@ -151,14 +151,13 @@ btf.addGlobalFn('pjaxComplete', () => {
 }</script><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="/css/post-heatmap.css"><link rel="stylesheet" href="/css/random-posts.css"><meta name="generator" content="Hexo 8.1.1"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/author.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">268</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">213</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">26</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/photos/"><i class="fa-fw fas fa-camera"></i><span> 光影</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"></a></span><div id="menus"><div id="search-button"><span class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></span></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/photos/"><i class="fa-fw fas fa-camera"></i><span> 光影</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><h1 class="title-seo">光影</h1></header><main class="layout hide-aside" id="content-inner"><div id="page"><div class="page-title">光影</div><div class="container" id="article-container"><style>#content-inner:has(#gp){width:88.4%;max-width:1358px;padding:0;margin:0 auto}
 #page:has(#gp){width:100%!important;max-width:none!important;background:none!important;box-shadow:none!important;padding:0!important}
 #page:has(#gp)>.page-title,#content-inner:has(#gp) #aside-content{display:none!important}
-body:has(#gp) #nav a[href$="/photos/"]{color:#74c8eb!important;border-bottom:2px solid}
 #gp{--ink:#25282c;--dim:#636974;--rule:#d1d4d8;--dot:#49addb;--gap:clamp(5px,.6vw,11px);color:var(--ink);padding:clamp(24px,3vw,58px) 0 70px;line-height:1.5;text-align:left;letter-spacing:0}
 [data-theme=dark] #gp{--ink:#eee;--dim:#aaa;--rule:#484848;--dot:#8cd8ff}
 #gp *{box-sizing:border-box}
 #gp .gp-head,#gp label,#gp .gp-place{display:flex;align-items:center;gap:8px}
-#gp .gp-head{justify-content:space-between;font-size:clamp(26px,2.25vw,36px);border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:30px}
+#gp .gp-head{justify-content:flex-end;border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:30px}
+#gp .gp-head>div[role="heading"]{display:none!important}
 #gp small{color:var(--dim);font-size:clamp(15px,1.2vw,20px)}
-#gp .gp-head small{vertical-align:middle;letter-spacing:.26em;margin-left:6px;font-size:.5em}
 #gp label{font-size:clamp(15px,1.25vw,20px)}
 #gp select{cursor:pointer;background:transparent;border:0;font:inherit;color:inherit;padding:4px}
 #gp option{background:var(--card-bg,#fff);color:var(--ink)}
@@ -187,10 +186,12 @@ html:has(#gp dialog[open]){overflow:hidden}
 #gp dialog button:nth-child(2){left:12px}
 #gp .gp-full{width:100%;height:calc(100% - 130px);background:center/contain no-repeat}
 #gp output{position:absolute;bottom:15px;max-width:94%;font-size:15px;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+
 @media(max-width:850px){
  #gp .gp-entry{grid-template-columns:76px 1fr}
  #gp .gp-body{padding:0 0 32px 20px}
 }
+
 @media(max-width:640px){
  #content-inner:has(#gp){width:92%}
  #gp .gp-entry{display:block;position:relative;padding-left:16px}
@@ -198,19 +199,17 @@ html:has(#gp dialog[open]){overflow:hidden}
  #gp time small{margin:0;font-size:14px}
  #gp .gp-body{position:static;padding:0 0 30px}
  #gp .gp-body:after{width:8px;height:8px}
- #gp .gp-head small{letter-spacing:.14em;font-size:11px;margin:0}
  #gp .gp-head{margin-bottom:20px}
  #gp label{gap:2px;font-size:14px}
  #gp .gp-place{font-size:14px;margin-bottom:4px}
  #gp .gp-note{font-size:16px;margin-bottom:12px}
-
 }
+
 #gp button.gp-more{margin:12px auto;padding:14px 24px;border-radius:6px;background:transparent;border:1px solid var(--rule);font-size:15px;color:var(--ink)}
 
 body:has(#gp),body:has(#gp) #body-wrap,body:has(#gp) #web_bg{background:#0b0b0b!important}
 body:has(#gp) #page-header,body:has(#gp) #nav,body:has(#gp) #footer{background:#101010!important}
 body:has(#gp) #nav .site-page,body:has(#gp) #nav .site-name,body:has(#gp) #nav #toggle-menu{color:#ccc}
-body:has(#gp) #nav .site-page[href$="/photos/"]{color:#8cd8ff!important}
 body:has(#gp) #nav .menus_item_child{background:#191919}
 body:has(#gp) #gp{--ink:#eee;--dim:#aaa;--rule:#454545;--dot:#8cd8ff;color-scheme:dark}
 #gp option{background:#181818}
@@ -223,9 +222,8 @@ body:has(#gp) #gp{--ink:#eee;--dim:#aaa;--rule:#454545;--dot:#8cd8ff;color-schem
 #gp .gp-place{font-size:clamp(14px,1.22vw,18px)}
 #gp .gp-note{font-size:clamp(16px,1.45vw,22px)}
 @media(max-width:640px){#gp .gp-note{margin-bottom:12px}}
-@media(prefers-reduced-motion:reduce){#gp .gp-shot:hover span{transform:none}}
-</style><section id="gp">
- <div class="gp-head"><div role="heading" aria-level="1">光影 <small>GLIMPSES</small></div>
+@media(prefers-reduced-motion:reduce){#gp .gp-shot:hover span{transform:none}}</style><section id="gp">
+<div class="gp-head">
  <label><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6M17 2v6M3 11h18"/></svg><select aria-label="按年份筛选"><option value="">全部年份</option><option value="2026">2026 年</option></select></label></div>
  <section class="gp-entry" data-year="2026">
  <time datetime="2026-12-30">12.30<small>2026</small></time>
