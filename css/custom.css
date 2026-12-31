@@ -1,4 +1,3 @@
-
 /* 竞赛获奖标题 */
 .pz-about .pz-section-head {
   display: flex;
@@ -41,7 +40,7 @@
 /* 悬停效果 */
 .pz-about .pz-award-item:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 22px rgba(59,130,246,0.15);
+  box-shadow: 0 8px 22px rgba(59, 130, 246, 0.15);
 }
 
 /* 奖牌图标 */
@@ -126,7 +125,7 @@
 /* 获得焦点时 */
 .pz-tag-search-box:focus-within {
   border-color: #49a6e9;
-  box-shadow: 0 0 0 3px rgba(73,166,233,.12);
+  box-shadow: 0 0 0 3px rgba(73, 166, 233, .12);
 }
 
 /* 搜索图标 */
@@ -227,3 +226,38 @@
   text-align: left !important;
   justify-content: flex-start !important;
 }
+
+/* porzlck compact start | Butterfly 5.5.4 */
+#recent-posts.nc>.recent-post-items>.recent-post-item:has(> .recent-post-info.no-cover) {
+  height: auto;
+  min-height: clamp(160px, 33.33vh - 55px, 280px);
+  margin-bottom: 22px;
+}
+
+#recent-posts.nc .recent-post-item>.recent-post-info.no-cover {
+  min-width: 0;
+  padding-block: 19px;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+  #recent-posts.nc>.recent-post-items>.recent-post-item:has(> .recent-post-info.no-cover) {
+    min-height: 0;
+    margin-bottom: 12px;
+  }
+
+  #recent-posts.nc .recent-post-item>.recent-post-info.no-cover {
+    padding-block: 21px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-theme="dark"] #recent-posts.nc .recent-post-item:has(> .recent-post-info.no-cover):hover {
+    background-color: #171717;
+  }
+
+  [data-theme="dark"] #recent-posts.nc .recent-post-item>.recent-post-info.no-cover>.article-title:hover {
+    color: #87d7ff;
+  }
+}
+
