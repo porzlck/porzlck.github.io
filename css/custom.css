@@ -261,3 +261,7 @@
   }
 }
 
+/* 隐藏光影页面左上角标题 */
+.gp-head > [role="heading"] {
+  visibility: hidden !important;
+}
